@@ -280,6 +280,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-C:\users\jhosu\.local\bin\python3.15.exe -m pip install -r requirements.txt
