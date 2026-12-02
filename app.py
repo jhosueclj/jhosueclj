@@ -1,6 +1,6 @@
 """
 Simulador de vibraciones y resonancia en la suspensión de un automóvil
-Modelo masa-resorte-amortiguador resuelto con Runge-Kutta de cuarto orden (RK4)
+Modelo masa-resorte-amortiguador resuelto con RK4
 
 """
 import numpy as np
@@ -111,8 +111,7 @@ def main():
     st.title("Simulador de vibraciones y resonancia en la suspensión")
     st.caption(
         "Modelo masa–resorte–amortiguador de 1 grado de libertad · "
-        "m·x'' + c·x' + k·x = F(t) · Solución numérica con Runge-Kutta de 4.º orden. "
-        "Modelo académico simplificado."
+        "m·x'' + c·x' + k·x = F(t) · Solución con RK4. "
     )
 
     # ---------------- Barra lateral ----------------
