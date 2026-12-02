@@ -107,8 +107,8 @@ def barrido_frecuencias(m, k, zeta, escenario, F0, A, h, n_f=60):
 def main():
     import streamlit as st
 
-    st.set_page_config(page_title="Suspensión RK4", page_icon="🚗", layout="wide")
-    st.title("🚗 Simulador de vibraciones y resonancia en la suspensión")
+    st.set_page_config(page_title="Suspensión RK4", layout="wide")
+    st.title("Simulador de vibraciones y resonancia en la suspensión")
     st.caption(
         "Modelo masa–resorte–amortiguador de 1 grado de libertad · "
         "m·x'' + c·x' + k·x = F(t) · Solución numérica con Runge-Kutta de 4.º orden. "
@@ -164,7 +164,7 @@ def main():
     a_rel = np.array([f(ti, yi)[1] for ti, yi in zip(t, Y)])
     a_abs = (-p["c"] * v - k * x) / m          # aceleración absoluta de la masa
 
-    tab1, tab2, tab3 = st.tabs(["📈 Respuesta temporal", "🎯 Curva de frecuencia", "✅ Validación"])
+    tab1, tab2, tab3 = st.tabs(["Respuesta temporal", "Curva de frecuencia", "Validación"])
 
     # ---- Pestaña 1 ----
     with tab1:
